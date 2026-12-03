@@ -1,4 +1,4 @@
-{
+git commit {
   "name": "Heluna Shop",
   "short_name": "Heluna Shop",
   "description": "karibu katika heluna shop",
@@ -13,19 +13,19 @@
     {
       "src": "C:\Users\Tornado\Downloads\icon.webp",
       "sizes": "192x192",
-      "type": "image/png",
+      "type": "image/webp",
       "purpose": "any"
     },
     {
       "src": "C:\Users\Tornado\Downloads\icon.webp",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/webp",
       "purpose": "any"
     },
     {
       "src": "C:\Users\Tornado\Downloads\icon.webp",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/webp",
       "purpose": "maskable"
     }
   ]
