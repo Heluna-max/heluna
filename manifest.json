@@ -1,0 +1,32 @@
+{
+  "name": "Heluna Shop",
+  "short_name": "Heluna Shop",
+  "description": "karibu katika heluna shop",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#314A61",
+  "lang": "sw",
+  "icons": [
+    {
+      "src": "C:\Users\Tornado\Downloads\icon.webp",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "C:\Users\Tornado\Downloads\icon.webp",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "C:\Users\Tornado\Downloads\icon.webp",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
